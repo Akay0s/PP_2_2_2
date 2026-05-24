@@ -13,11 +13,11 @@ public class CarServiceImpl implements CarService {
 
     public CarServiceImpl() {
         carList = new ArrayList<>();
-        carList.add(new Car("Audi Q8 ", "Black ", 2022));
-        carList.add(new Car("BMW M5 CS ", "Blue ", 2019));
-        carList.add(new Car("Ford Raptor ", "Gray ", 2021));
+        carList.add(new Car("Audi RS6 ", "Black ", 2022));
+        carList.add(new Car("BMW M5 ", "Blue ", 2019));
+        carList.add(new Car("Ram TRX ", "Red ", 2021));
         carList.add(new Car("Golf Rock ", "Green ", 2020));
-        carList.add(new Car("Honda Civic ", "Yellow ", 2014));
+        carList.add(new Car("Honda Accord 9 ", "Yellow ", 2014));
     }
 
     @Override
